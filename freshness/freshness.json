@@ -1,18 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-06T14:51:59+00:00",
+  "generated_at_utc": "2026-12-07T17:51:34+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 2,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-06T13:25:56+00:00",
-      "since": "2026-11-05T13:41:30+00:00",
-      "verified_added_to_queue": 1,
-      "verified_pmids": [
-        "42670304"
-      ]
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 1,
@@ -292,6 +281,18 @@
       "since": "2026-12-05T14:53:11+00:00",
       "verified_added_to_queue": 0,
       "verified_pmids": []
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 3,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-07T17:51:34+00:00",
+      "since": "2026-12-06T14:51:59+00:00",
+      "verified_added_to_queue": 2,
+      "verified_pmids": [
+        "42518164",
+        "42801579"
+      ]
     }
   ],
   "queue_preview": [
@@ -696,5 +697,5 @@
       "title": "An integrative multi-omics approach identifies microbiome alterations linked to pathological and behavioral features in autism spectrum disorder."
     }
   ],
-  "queue_size": 289
+  "queue_size": 291
 }
