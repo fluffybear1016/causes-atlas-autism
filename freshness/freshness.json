@@ -1,16 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-09T19:38:58+00:00",
+  "generated_at_utc": "2026-12-10T21:36:17+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 1,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-09T14:40:12+00:00",
-      "since": "2026-11-08T12:25:25+00:00",
-      "verified_added_to_queue": 0,
-      "verified_pmids": []
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 1,
@@ -295,6 +286,17 @@
       "verified_pmids": [
         "43151115"
       ]
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 2,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-10T21:36:17+00:00",
+      "since": "2026-12-09T19:38:58+00:00",
+      "verified_added_to_queue": 1,
+      "verified_pmids": [
+        "43161293"
+      ]
     }
   ],
   "queue_preview": [
@@ -499,6 +501,14 @@
       "title": "Is Oxidative Stress a Shared Mechanism Linking Autism Regression, Late Diagnosis, and Sex-Disparate Diagnostic Timing?"
     },
     {
+      "first_author": "Wong OW",
+      "journal": "Nat Commun",
+      "matched_queries_count": 1,
+      "pmid": "43161293",
+      "pubdate": "2026 Nov 3",
+      "title": "Gut microbiome of children with Autism Spectrum Disorder associates with clinical severity."
+    },
+    {
       "first_author": "Halim V",
       "journal": "Eur J Pediatr",
       "matched_queries_count": 1,
@@ -689,15 +699,7 @@
       "pmid": "41876480",
       "pubdate": "2026 Mar 24",
       "title": "The role of the oxytocinergic system in oral microbiome composition in children with autism: evidence from a randomized controlled trial of intranasal oxytocin."
-    },
-    {
-      "first_author": "Mi K",
-      "journal": "Cell Rep Med",
-      "matched_queries_count": 1,
-      "pmid": "41806837",
-      "pubdate": "2026 Mar 17",
-      "title": "An integrative multi-omics approach identifies microbiome alterations linked to pathological and behavioral features in autism spectrum disorder."
     }
   ],
-  "queue_size": 292
+  "queue_size": 293
 }
