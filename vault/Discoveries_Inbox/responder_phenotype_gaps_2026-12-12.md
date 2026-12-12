@@ -42,4 +42,4 @@ For each candidate above:
 ## Provenance
 
 - Pipeline: `scripts/find_responder_phenotype_gaps.py`
-- Run timestamp: 2026-12-12T00:02:06.855492Z
+- Run timestamp: 2026-12-12T22:51:28.447539Z
