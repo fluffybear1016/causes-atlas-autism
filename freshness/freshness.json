@@ -1,6 +1,6 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-16T01:43:34+00:00",
+  "generated_at_utc": "2026-12-16T16:28:42+00:00",
   "last_30_daily_logs": [
     {
       "atlas_pmid_count": 1094,
@@ -286,15 +286,12 @@
     },
     {
       "atlas_pmid_count": 1094,
-      "candidates_found": 3,
+      "candidates_found": 1,
       "queries_run": 9,
-      "run_at_utc": "2026-12-16T01:43:34+00:00",
-      "since": "2026-12-14T23:52:22+00:00",
-      "verified_added_to_queue": 2,
-      "verified_pmids": [
-        "43174883",
-        "43189984"
-      ]
+      "run_at_utc": "2026-12-16T16:28:41+00:00",
+      "since": "2026-12-16T01:43:34+00:00",
+      "verified_added_to_queue": 0,
+      "verified_pmids": []
     }
   ],
   "queue_preview": [
