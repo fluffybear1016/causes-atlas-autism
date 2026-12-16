@@ -1,19 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-14T23:52:22+00:00",
+  "generated_at_utc": "2026-12-16T01:43:34+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 3,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-14T12:41:38+00:00",
-      "since": "2026-11-13T13:37:02+00:00",
-      "verified_added_to_queue": 2,
-      "verified_pmids": [
-        "43027382",
-        "43030172"
-      ]
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 1,
@@ -295,6 +283,18 @@
       "since": "2026-12-13T20:35:42+00:00",
       "verified_added_to_queue": 0,
       "verified_pmids": []
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 3,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-16T01:43:34+00:00",
+      "since": "2026-12-14T23:52:22+00:00",
+      "verified_added_to_queue": 2,
+      "verified_pmids": [
+        "43174883",
+        "43189984"
+      ]
     }
   ],
   "queue_preview": [
@@ -515,6 +515,14 @@
       "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis."
     },
     {
+      "first_author": "Zaitone SA",
+      "journal": "Nutrients",
+      "matched_queries_count": 1,
+      "pmid": "43174883",
+      "pubdate": "2026 Nov 24",
+      "title": "Nutrition and Autism Spectrum Disorder: A Narrative Review of Dietary and Nutrient-Based Interventions in the Context of the Gut-Brain Axis."
+    },
+    {
       "first_author": "\u00d6zt\u00fcrk Y",
       "journal": "Nutr Health",
       "matched_queries_count": 1,
@@ -689,15 +697,7 @@
       "pmid": "41525869",
       "pubdate": "2026 Mar 28",
       "title": "Interactions of vitamins and gut microbiota in neurodevelopmental disorders."
-    },
-    {
-      "first_author": "Evenepoel M",
-      "journal": "Transl Psychiatry",
-      "matched_queries_count": 1,
-      "pmid": "41876480",
-      "pubdate": "2026 Mar 24",
-      "title": "The role of the oxytocinergic system in oral microbiome composition in children with autism: evidence from a randomized controlled trial of intranasal oxytocin."
     }
   ],
-  "queue_size": 293
+  "queue_size": 295
 }
