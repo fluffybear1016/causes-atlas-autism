@@ -108,4 +108,4 @@ Pattern miner #2 of the autonomous discovery pipeline. These are intervention pa
 ## Provenance
 
 - Pipeline: `scripts/find_combination_gaps.py`
-- Run timestamp: 2026-12-16T02:44:19.442693Z
+- Run timestamp: 2026-12-16T17:42:36.666037Z
