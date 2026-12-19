@@ -1,16 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-18T11:45:33+00:00",
+  "generated_at_utc": "2026-12-19T11:13:11+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 1,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-17T15:08:10+00:00",
-      "since": "2026-11-16T14:16:16+00:00",
-      "verified_added_to_queue": 0,
-      "verified_pmids": []
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 2,
@@ -292,9 +283,29 @@
       "verified_pmids": [
         "42914764"
       ]
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 3,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-19T11:13:11+00:00",
+      "since": "2026-12-18T11:45:33+00:00",
+      "verified_added_to_queue": 2,
+      "verified_pmids": [
+        "43002898",
+        "43086580"
+      ]
     }
   ],
   "queue_preview": [
+    {
+      "first_author": "Yu X",
+      "journal": "J Neuroimmunol",
+      "matched_queries_count": 1,
+      "pmid": "43002898",
+      "pubdate": "2027 Feb",
+      "title": "Critical advances and translational bottlenecks of gut microbiota-gut-brain axis targeted therapy for neurodegenerative and neurodevelopmental disorders."
+    },
     {
       "first_author": "P\u00e9rez N",
       "journal": "Biomolecules",
@@ -552,6 +563,14 @@
       "title": "Cannabis sativa Extract Modulates Gut Microbial Metabolism in Autism Spectrum Disorder and Neurotypical Microbiota: An Exploratory In Vitro Study."
     },
     {
+      "first_author": "Wang Y",
+      "journal": "World J Pediatr",
+      "matched_queries_count": 1,
+      "pmid": "43086580",
+      "pubdate": "2026 Nov",
+      "title": "Multi-omics profiling of the impact of ketogenic diet in children with autism spectrum disorder on core symptoms and the gut-brain axis: a randomized clinical t"
+    },
+    {
       "first_author": "Aili A",
       "journal": "J Pediatr Gastroenterol Nutr",
       "matched_queries_count": 1,
@@ -678,23 +697,7 @@
       "pmid": "41670197",
       "pubdate": "2026 Mar 9",
       "title": "Integrated probiotic benefits of Limosilactobacillus fermentum PY-1 from the traditional fermented food \"Suancai\" drive antioxidant enhancement, immune protecti"
-    },
-    {
-      "first_author": "Chan MX",
-      "journal": "Nutrients",
-      "matched_queries_count": 1,
-      "pmid": "41978177",
-      "pubdate": "2026 Mar 31",
-      "title": "Effects of Probiotic Supplementation on Core Symptoms of Autism Spectrum Disorder in Children."
-    },
-    {
-      "first_author": "Liu L",
-      "journal": "Behav Brain Res",
-      "matched_queries_count": 1,
-      "pmid": "41525869",
-      "pubdate": "2026 Mar 28",
-      "title": "Interactions of vitamins and gut microbiota in neurodevelopmental disorders."
     }
   ],
-  "queue_size": 296
+  "queue_size": 298
 }
