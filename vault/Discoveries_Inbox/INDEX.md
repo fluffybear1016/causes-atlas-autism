@@ -4,6 +4,7 @@ Daily pattern-miner runs. Candidates require human curator review.
 
 | Date | Total candidates | Summary |
 | --- | --- | --- |
+| 2026-12-29 | 139 | [2026-12-29_summary.md](2026-12-29_summary.md) |
 | 2026-12-28 | 139 | [2026-12-28_summary.md](2026-12-28_summary.md) |
 | 2026-12-27 | 139 | [2026-12-27_summary.md](2026-12-27_summary.md) |
 | 2026-12-26 | 139 | [2026-12-26_summary.md](2026-12-26_summary.md) |
