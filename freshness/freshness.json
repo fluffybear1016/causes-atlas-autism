@@ -1,16 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-28T15:04:20+00:00",
+  "generated_at_utc": "2026-12-29T14:12:07+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 1,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-27T15:48:38+00:00",
-      "since": "2026-11-26T15:59:50+00:00",
-      "verified_added_to_queue": 0,
-      "verified_pmids": []
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 3,
@@ -286,6 +277,17 @@
       "since": "2026-12-27T12:20:20+00:00",
       "verified_added_to_queue": 0,
       "verified_pmids": []
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 2,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-29T14:12:07+00:00",
+      "since": "2026-12-28T15:04:20+00:00",
+      "verified_added_to_queue": 1,
+      "verified_pmids": [
+        "43246432"
+      ]
     }
   ],
   "queue_preview": [
@@ -690,5 +692,5 @@
       "title": "Integrated probiotic benefits of Limosilactobacillus fermentum PY-1 from the traditional fermented food \"Suancai\" drive antioxidant enhancement, immune protecti"
     }
   ],
-  "queue_size": 298
+  "queue_size": 299
 }
