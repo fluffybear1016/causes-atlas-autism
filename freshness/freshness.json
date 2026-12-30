@@ -1,19 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-29T14:12:07+00:00",
+  "generated_at_utc": "2026-12-30T13:23:03+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 3,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-28T14:44:07+00:00",
-      "since": "2026-11-27T15:48:38+00:00",
-      "verified_added_to_queue": 2,
-      "verified_pmids": [
-        "42383392",
-        "43102633"
-      ]
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 1,
@@ -288,9 +276,38 @@
       "verified_pmids": [
         "43246432"
       ]
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 4,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-30T13:23:03+00:00",
+      "since": "2026-12-29T14:12:07+00:00",
+      "verified_added_to_queue": 3,
+      "verified_pmids": [
+        "41037658",
+        "43160287",
+        "43255280"
+      ]
     }
   ],
   "queue_preview": [
+    {
+      "first_author": "Hina S",
+      "journal": "Exp Neurol",
+      "matched_queries_count": 1,
+      "pmid": "43160287",
+      "pubdate": "2027 Mar",
+      "title": "Gut microbial metabolites in brain homeostasis: Mechanisms, disease relevance, and therapeutic translation."
+    },
+    {
+      "first_author": "Sun W",
+      "journal": "Psychol Health Med",
+      "matched_queries_count": 1,
+      "pmid": "41037658",
+      "pubdate": "2027 Jan",
+      "title": "Efficacy of gut microbiota-based therapy for autism Spectrum Disorder and attention Deficit Hyperactivity Disorder: a systematic review and meta-analysis."
+    },
     {
       "first_author": "Yu X",
       "journal": "J Neuroimmunol",
@@ -674,23 +691,7 @@
       "pmid": "41603371",
       "pubdate": "2026 May",
       "title": "Symptomatic Vitamin and Nutrient Deficiencies of Autism Spectrum Disorder and the Potential for Treatment."
-    },
-    {
-      "first_author": "Kostenko RTD",
-      "journal": "J Pediatr (Rio J)",
-      "matched_queries_count": 1,
-      "pmid": "41120047",
-      "pubdate": "2026 Mar-Apr",
-      "title": "Dietary and nutritional interventions in the treatment of childhood neuropsychiatric disorders: evidence and myths."
-    },
-    {
-      "first_author": "Feng P",
-      "journal": "Food Funct",
-      "matched_queries_count": 1,
-      "pmid": "41670197",
-      "pubdate": "2026 Mar 9",
-      "title": "Integrated probiotic benefits of Limosilactobacillus fermentum PY-1 from the traditional fermented food \"Suancai\" drive antioxidant enhancement, immune protecti"
     }
   ],
-  "queue_size": 299
+  "queue_size": 302
 }

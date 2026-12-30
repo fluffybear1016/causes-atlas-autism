@@ -1,0 +1,14 @@
+{
+  "all_authors_joined": "Byun JY; Frempong U; Wang L; Shen C",
+  "doi": "doi: 10.1177/13623613261518360",
+  "first_author": "Byun JY",
+  "journal": "Autism",
+  "matched_queries": [
+    "autism[tiab] AND (\"cerebral folate\"[tiab] OR \"folate receptor\"[tiab])",
+    "autism[tiab] AND (leucovorin[tiab] OR folinic[tiab])"
+  ],
+  "pmid": "43255280",
+  "pubdate": "2026 Dec 30",
+  "title": "Prescription Patterns of Leucovorin and Co-Occurring Conditions Among Autistic Children in 2015-2023: A Retrospective Study Using the MarketScan Database.",
+  "verified_at": "2026-12-30T13:23:02+00:00"
+}

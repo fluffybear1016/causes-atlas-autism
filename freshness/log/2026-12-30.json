@@ -1,0 +1,13 @@
+{
+  "atlas_pmid_count": 1094,
+  "candidates_found": 4,
+  "queries_run": 9,
+  "run_at_utc": "2026-12-30T13:23:03+00:00",
+  "since": "2026-12-29T14:12:07+00:00",
+  "verified_added_to_queue": 3,
+  "verified_pmids": [
+    "41037658",
+    "43160287",
+    "43255280"
+  ]
+}
