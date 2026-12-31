@@ -1,16 +1,7 @@
 {
   "atlas_pmid_count": 905,
-  "generated_at_utc": "2026-12-30T13:23:03+00:00",
+  "generated_at_utc": "2026-12-31T13:39:17+00:00",
   "last_30_daily_logs": [
-    {
-      "atlas_pmid_count": 1094,
-      "candidates_found": 1,
-      "queries_run": 9,
-      "run_at_utc": "2026-11-29T14:44:18+00:00",
-      "since": "2026-11-28T14:44:07+00:00",
-      "verified_added_to_queue": 0,
-      "verified_pmids": []
-    },
     {
       "atlas_pmid_count": 1094,
       "candidates_found": 1,
@@ -289,6 +280,17 @@
         "43160287",
         "43255280"
       ]
+    },
+    {
+      "atlas_pmid_count": 1094,
+      "candidates_found": 2,
+      "queries_run": 9,
+      "run_at_utc": "2026-12-31T13:39:17+00:00",
+      "since": "2026-12-30T13:23:03+00:00",
+      "verified_added_to_queue": 1,
+      "verified_pmids": [
+        "42955268"
+      ]
     }
   ],
   "queue_preview": [
@@ -315,6 +317,14 @@
       "pmid": "43002898",
       "pubdate": "2027 Feb",
       "title": "Critical advances and translational bottlenecks of gut microbiota-gut-brain axis targeted therapy for neurodegenerative and neurodevelopmental disorders."
+    },
+    {
+      "first_author": "Nogay NH",
+      "journal": "Crit Rev Food Sci Nutr",
+      "matched_queries_count": 1,
+      "pmid": "42955268",
+      "pubdate": "2027",
+      "title": "The potential role of dietary polyphenols in the management of gastrointestinal issues in autism spectrum disorder."
     },
     {
       "first_author": "P\u00e9rez N",
@@ -683,15 +693,7 @@
       "pmid": "41762172",
       "pubdate": "2026 May",
       "title": "Psychobiotics and the microbiota-gut-brain axis: Emerging paradigms in mental health modulation."
-    },
-    {
-      "first_author": "McAbee GN",
-      "journal": "J Child Neurol",
-      "matched_queries_count": 1,
-      "pmid": "41603371",
-      "pubdate": "2026 May",
-      "title": "Symptomatic Vitamin and Nutrient Deficiencies of Autism Spectrum Disorder and the Potential for Treatment."
     }
   ],
-  "queue_size": 302
+  "queue_size": 303
 }
